@@ -1,7 +1,7 @@
 const { test, expect } = require("@playwright/test");
 
 
-test.only('Client App Login', async({page}) => 
+test('Client App Login', async({page}) => 
 {
     const productName = 'ZARA COAT 3';
     const products = page.locator('.card-body');
@@ -69,7 +69,7 @@ test.only('Client App Login', async({page}) =>
 
     const orderIdDetails = await page.locator(".col-text").textContent();
     expect(orderId.includes(orderIdDetails)).toBeTruthy(); //assertion
-
-    await page.pause();
+    
+    // await page.pause();
 
 })
